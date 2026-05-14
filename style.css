@@ -1,0 +1,125 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 60px;
+background:black;
+border-bottom:2px solid #ff003c;
+}
+
+.navbar ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.navbar a{
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.3s;
+}
+
+.navbar a:hover{
+color:#ff003c;
+}
+
+/* HERO */
+.hero{
+height:95vh;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48') center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:4rem;
+color:#ff003c;
+margin-bottom:15px;
+}
+
+.hero-text p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+button{
+padding:15px 40px;
+background:#ff003c;
+border:none;
+color:white;
+font-size:18px;
+border-radius:40px;
+cursor:pointer;
+font-weight:bold;
+transition:.3s;
+}
+
+button:hover{
+background:white;
+color:black;
+}
+
+/* SERVICES */
+.services{
+padding:80px 20px;
+text-align:center;
+}
+
+.services h2{
+font-size:2.7rem;
+margin-bottom:40px;
+color:#ff003c;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.card{
+background:#111;
+padding:30px;
+width:280px;
+border-radius:18px;
+border:1px solid #ff003c;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #ff003c;
+}
+
+/* CONTACT */
+.contact{
+padding:70px;
+text-align:center;
+background:#080808;
+}
+
+/* FOOTER */
+footer{
+background:black;
+padding:20px;
+text-align:center;
+color:#bbb;
+}
